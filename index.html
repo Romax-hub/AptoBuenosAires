@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartamento en alquiler o venta</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- BOTÓN MENÚ HAMBURGUESA -->
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- SIDEBAR -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2><i class="fas fa-home"></i> Apartamento en alquiler o venta</h2>
+            <p>Conjunto Residencial Buenos Aires</p>
+            <p>Cl. 3 D #75A-30, Las Farallones, Cali, Valle del Cauca</p>
+        </div>
+        <ul class="nav-menu">
+            <!-- Cambiar aquí los enlaces del menú si necesitas agregar más secciones -->
+            <li class="nav-item">
+                <a href="#ubicacion" class="nav-link active" data-section="ubicacion">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Ubicación</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#imagenes" class="nav-link" data-section="imagenes">
+                    <i class="fas fa-images"></i>
+                    <span>Imágenes y Videos</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#documentos" class="nav-link" data-section="documentos">
+                    <i class="fas fa-file-alt"></i>
+                    <span>Documentos Solicitados</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#contacto" class="nav-link" data-section="contacto">
+                    <i class="fas fa-envelope"></i>
+                    <span>Mayores Informes</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content" id="mainContent">
+        
+        <!-- SECCIÓN UBICACIÓN -->
+        <section class="section active" id="ubicacion">
+            <h1>Ubicación Privilegiada</h1>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Detalles de la Ubicación</h3>
+                    <!-- Cambiar aquí la información de ubicación -->
+                    <div class="location-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Cl. 3 D #75A-30, Las Farallones, Cali, Valle del Cauca</span>
+                    </div>
+                    <div class="location-detail">
+                        <i class="fas fa-subway"></i>
+                        <span>Estación del Mio Capri (5 min caminando)</span>
+                    </div>
+                    <div class="location-detail">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Supermercado a 2 cuadras</span>
+                    </div>
+                    <div class="location-detail">
+                        <i class="fas fa-hospital"></i>
+                        <span>Hospital Psiquiátrico Universitario del Valle (10 min caminando)</span>
+                    </div>
+                    <div class="location-detail">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Universidad Cooperativa de Colombia (10 min caminando)</span>
+                    </div>
+                    <div class="location-detail">
+                        <i class="fas fa-tree"></i>
+                        <span>Parque de Nápoles a una cuadra</span>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <!-- Cambiar aquí la URL del mapa por tu ubicación específica -->
+                    <!-- Para obtener el código, ve a Google Maps, busca tu dirección, haz clic en "Compartir" > "Incorporar mapa" -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.8385427120456!2d-76.547394!3d3.3895746000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a15f3636e71b%3A0xf16ff6e5b2773f4a!2sConjunto%20Residencial%20Buenos%20Aires!5e0!3m2!1ses-419!2sco!4v1757888254886!5m2!1ses-419!2sco" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN IMÁGENES Y VIDEOS -->
+        <section class="section" id="imagenes">
+            <h1>Galería del Apartamento</h1>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <!-- Cambiar aquí las imágenes por las fotos reales del apartamento -->
+                    <!-- Para videos de YouTube: copia el ID del video y reemplaza en el src -->
+                    <div class="carousel-item active">
+                        <img src="https://uploads.onecompiler.io/435h9933g/43wr2ktf2/SALa.jpg" alt="Sala principal">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://uploads.onecompiler.io/435h9933g/43wr2ktf2/Habitacion_principal.jpg" alt="Habitación principal">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://uploads.onecompiler.io/435h9933g/43wr2ktf2/bano_principa_.jpeg" alt="Baño principal">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://uploads.onecompiler.io/435h9933g/43wr2ktf2/habiatacion-AUX.jpg" alt="Habitaciones auxiliares">
+                    </div>
+                    <div class="carousel-item">
+                        <!-- Cambiar el ID del video por uno real del apartamento -->
+                        <iframe src="https://www.youtube.com/embed/ORlCFRpftes" title="Video tour del apartamento" allowfullscreen></iframe>
+                    </div>
+                    
+                    <button class="carousel-btn prev" onclick="changeSlide(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next" onclick="changeSlide(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    
+                    <div class="carousel-nav">
+                        <span class="nav-dot active" onclick="currentSlide(1)"></span>
+                        <span class="nav-dot" onclick="currentSlide(2)"></span>
+                        <span class="nav-dot" onclick="currentSlide(3)"></span>
+                        <span class="nav-dot" onclick="currentSlide(4)"></span>
+                        <span class="nav-dot" onclick="currentSlide(5)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DOCUMENTOS -->
+        <section class="section" id="documentos">
+            <h1>Documentos Requeridos</h1>
+            <div class="documents-grid">
+                <div class="document-category">
+                    <h3><i class="fas fa-user"></i> Documentos Personales</h3>
+                    <ul class="document-list">
+                        <!-- Modificar aquí la lista de documentos según tus requerimientos -->
+                        <li>Solicitud arrendamiento MINERVA 55-12 tramita arrendador y fiador</li>
+                        <li>Cédula de ciudadanía (copia)</li>
+                        <li>Certificado de ingresos</li>
+                        <li>Últimos 3 comprobantes de pago</li>
+                        <li>Carta laboral actualizada</li>
+                        <li>Referencias personales (2)</li>
+                    </ul>
+                </div>
+                
+                <div class="document-category">
+                    <h3><i class="fas fa-shield-alt"></i> Garantías</h3>
+                    <ul class="document-list">
+                        <li>Fiador con propiedad raíz</li>
+                        <li>Certificado de tradición (fiador)</li>
+                        <li>Cédula del fiador</li>
+                        <li>Certificado de ingresos (fiador)</li>
+                    </ul>
+                </div>
+                
+                <div class="document-category">
+                    <h3><i class="fas fa-money-bill-wave"></i> Pagos Iniciales</h3>
+                    <ul class="document-list">
+                        <li>Primer mes de arriendo</li>
+                        <li>Depósito en garantía (COP 300.000)</li>
+                        <li>Gastos notariales (autenticación del contrato)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section class="section" id="contacto">
+            <h1>Mayores Informes</h1>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3><i class="fas fa-address-card"></i> Información de Contacto</h3>
+                    
+                    <!-- Cambiar aquí tus datos de contacto -->
+                    <div class="contact-item">
+                        <i class="fas fa-user"></i>
+                        <div class="contact-detail">
+                            <strong>Nombre:</strong>
+                            <span>Romario Rivera</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-detail">
+                            <strong>Email:</strong>
+                            <a href="mailto:romario.enfermero@gmail.com">romario.enfermero@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-detail">
+                            <strong>Teléfono:</strong>
+                            <a href="tel:+573057541509">+57 305 754 1509</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div class="contact-detail">
+                            <strong>Horario de atención:</strong>
+                            <span>Lunes a Viernes: 9:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 2:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
